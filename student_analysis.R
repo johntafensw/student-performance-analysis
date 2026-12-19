@@ -44,4 +44,7 @@ plot(
 )
 
 abline(model, col = "red", lwd = 2)
+# 6. Calculate average study hours
+mean_study_hours <- mean(students$Study_Hours)
 
+cat("Average study hours:", mean_study_hours, "\n")
